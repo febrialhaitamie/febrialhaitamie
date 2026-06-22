@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nilai-Nilai Akhlak Sosial dalam Perspektif Hadis Nabi SAW</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #1e4620;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .logo-title h1 {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+        .nav-item {
+            position: relative;
+            display: inline-block;
+        }
+        .nav-btn {
+            background-color: #2e6932;
+            color: white;
+            padding: 10px 15px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .nav-btn:hover {
+            background-color: #3d8b43;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 250px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 100;
+            border-radius: 4px;
+            margin-top: 5px;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 14px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .dropdown-content a:last-child {
+            border-bottom: none;
+        }
+        .dropdown-content a:hover {
+            background-color: #f4f6f9;
+            color: #1e4620;
+        }
+        .nav-item:hover .dropdown-content {
+            display: block;
+        }
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            height: calc(100vh - 65px);
+            border: none;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-title">
+            <h1>E-Book: Akhlak Sosial Perspektif Hadis</h1>
+        </div>
+        <nav>
+            <a href="cover.html" target="content-frame" class="nav-btn">Beranda</a>
+            <a href="kata_pengantar.html" target="content-frame" class="nav-btn">Kata Pengantar</a>
+            
+            <div class="nav-item">
+                <button class="nav-btn">BAB I ▼</button>
+                <div class="dropdown-content">
+                    <a href="bab1.html" target="content-frame"><b>A. Landasan Teologis Akhlak Sosial</b></a>
+                    <a href="bab1.html#konsep" target="content-frame">1. Konsep Akhlak Sosial dalam Islam</a>
+                    <a href="bab1.html#indikator" target="content-frame">2. Akhlak Sosial sebagai Indikator Keimanan</a>
+                    <a href="bab1.html#prinsip" target="content-frame">3. Prinsip Dasar Relasi Sosial</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <button class="nav-btn">BAB II ▼</button>
+                <div class="dropdown-content">
+                    <a href="bab2.html" target="content-frame"><b>B. Bentuk-Bentuk Akhlak Sosial</b></a>
+                    <a href="bab2.html#personal" target="content-frame">1. Akhlak Personal Fondasi Interaksi</a>
+                    <a href="bab2.html#antarindividu" target="content-frame">2. Relasi Sosial Antarindividu</a>
+                    <a href="bab2.html#struktur" target="content-frame">3. Struktur Sosial: Keluarga & Masyarakat</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <button class="nav-btn">BAB III ▼</button>
+                <div class="dropdown-content">
+                    <a href="bab3.html" target="content-frame"><b>C. Relevansi Akhlak Sosial Kontemporer</b></a>
+                    <a href="bab3.html#publik" target="content-frame">1. Kemanfaatan Publik</a>
+                    <a href="bab3.html#modern" target="content-frame">2. Tantangan Kehidupan Sosial Modern</a>
+                    <a href="bab3.html#ekologis" target="content-frame">3. Etika Sosial & Kemanusiaan Ekologis</a>
+                </div>
+            </div>
+
+            <a href="daftar_pustaka.html" target="content-frame" class="nav-btn">Daftar Pustaka</a>
+            <a href="profil.html" target="content-frame" class="nav-btn">Profil</a>
+        </nav>
+    </header>
+
+    <div class="iframe-container">
+        <iframe src="cover.html" name="content-frame"></iframe>
+    </div>
+
+</body>
+</html>
